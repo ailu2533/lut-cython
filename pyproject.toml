@@ -1,0 +1,25 @@
+[build-system]
+requires = [
+    "setuptools>=61",
+    "wheel",
+    "Cython>=0.29.36",
+    "numpy>=1.20",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lut-cython"
+version = "0.1.0"
+description = "Cython LUT apply function"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.20",
+]
+
+[tool.setuptools]
+zip-safe = false
+py-modules = ["lut_cython"]
+
+[tool.setuptools.package-data]
+"*" = ["*.pyx"]

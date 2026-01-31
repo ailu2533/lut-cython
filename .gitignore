@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.dll
+*.dylib
+*.egg-info/
+.eggs/
+*.egg
+
+# Build artifacts
+build/
+dist/
+*.whl
+
+# Cython generated
+*.c
+*.cpp
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Data and outputs
+data/
+outputs/
+
+# UV lock (optional)
+.uv/
+uv.lock
+
+misc.xml
+
+.idea/
+
+*.so
+
+pillow_lut/

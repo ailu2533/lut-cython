@@ -1,0 +1,2 @@
+include README.md
+include lut_cython.pyx
